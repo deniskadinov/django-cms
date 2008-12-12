@@ -7,7 +7,8 @@ from models import Text
 
 class TextPlugin(CMSPluginBase):
     model = Text
-    name = _("text")
+    name = _("Text")
+    
     
     def render(self, request):
         return "hello world"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: django-cms\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-02-25 13:17+0100\n"
+"POT-Creation-Date: 2009-03-04 14:44+0100\n"
 "PO-Revision-Date: 2009-02-25 13:18+0100\n"
 "Last-Translator: Patrick Lauber <patrick.lauber@divio.ch>\n"
 "Language-Team: divio <developers@divio.ch>\n"
@@ -27,8 +27,7 @@ msgstr "Entwurf"
 msgid "Published"
 msgstr "Veröffentlicht"
 
-#: models.py:37
-#: templates/admin/cms/page/change_list_tree.html:13
+#: models.py:37 templates/admin/cms/page/change_list_tree.html:13
 msgid "author"
 msgstr "Verfasser"
 
@@ -37,8 +36,12 @@ msgid "publication date"
 msgstr "Veröffentlicht am"
 
 #: models.py:40
-msgid "When the page should go live. Status must be \"Published\" for page to go live."
-msgstr "Ab wann soll die Seite veröffentlicht werden? Der Status der Seite muss aber auf \"veröffentlicht\" sein. "
+msgid ""
+"When the page should go live. Status must be \"Published\" for page to go "
+"live."
+msgstr ""
+"Ab wann soll die Seite veröffentlicht werden? Der Status der Seite muss aber "
+"auf \"veröffentlicht\" sein. "
 
 #: models.py:41
 msgid "publication end date"
@@ -52,8 +55,7 @@ msgstr "Ablaufdatum der Seite. Leer lassen um nie abzulaufen."
 msgid "login required"
 msgstr "Login erforderlich"
 
-#: models.py:43
-#: templates/admin/cms/page/change_list_tree.html:10
+#: models.py:43 templates/admin/cms/page/change_list_tree.html:10
 msgid "in navigation"
 msgstr "In der Navigation"
 
@@ -82,8 +84,12 @@ msgid "reverse url id"
 msgstr "Reverse-Url-ID"
 
 #: models.py:47
-msgid "An unique identifier that is used with the page_url templatetag for linking to this page"
-msgstr "Ein einzigartiger Identifikator der benutzt wird um mit dem page_url templatetag auf diese Seite zu verlinken."
+msgid ""
+"An unique identifier that is used with the page_url templatetag for linking "
+"to this page"
+msgstr ""
+"Ein einzigartiger Identifikator der benutzt wird um mit dem page_url "
+"templatetag auf diese Seite zu verlinken."
 
 #: models.py:48
 msgid "navigation extenders"
@@ -93,8 +99,7 @@ msgstr "Navigations Erweiterungen"
 msgid "status"
 msgstr "Status"
 
-#: models.py:50
-#: templates/admin/cms/page/change_list_tree.html:12
+#: models.py:50 templates/admin/cms/page/change_list_tree.html:12
 msgid "template"
 msgstr "Vorlage"
 
@@ -110,13 +115,8 @@ msgstr "Die Webseite (domain) wo die Seite verfügbar ist."
 msgid "sites"
 msgstr "Websites"
 
-#: models.py:56
-#: models.py:303
-#: models.py:327
-#: models.py:361
-#: models.py:367
-#: admin/__init__.py:333
-#: templates/admin/cms/page/change_form.html:11
+#: models.py:56 models.py:303 models.py:327 models.py:361 models.py:367
+#: admin/__init__.py:333 templates/admin/cms/page/change_form.html:11
 msgid "page"
 msgstr "Seite"
 
@@ -176,15 +176,11 @@ msgstr "Seite Berechtigung"
 msgid "Page Permissions"
 msgstr "Seiten Berechtigungen"
 
-#: models.py:323
-#: models.py:363
-#: models.py:370
-#: admin/__init__.py:58
+#: models.py:323 models.py:363 models.py:370 admin/__init__.py:58
 msgid "language"
 msgstr "Sprache"
 
-#: models.py:324
-#: templates/admin/cms/page/change_list_tree.html:6
+#: models.py:324 templates/admin/cms/page/change_list_tree.html:6
 msgid "title"
 msgstr "Titel"
 
@@ -196,13 +192,11 @@ msgstr "Slug"
 msgid "path"
 msgstr "pfad"
 
-#: models.py:328
-#: models.py:372
+#: models.py:328 models.py:372
 msgid "creation date"
 msgstr "erstellt am"
 
-#: models.py:362
-#: models.py:369
+#: models.py:362 models.py:369
 msgid "slot"
 msgstr "Slot"
 
@@ -214,10 +208,11 @@ msgstr "Position"
 msgid "plugin_name"
 msgstr "Plugin Name"
 
-#: admin/__init__.py:61
-#: admin/__init__.py:74
+#: admin/__init__.py:61 admin/__init__.py:74
 msgid "Note: This page reloads if you change the selection. Save it first."
-msgstr "Achtung: Diese Seite wird neu geladen wenn sie die Auswahl ändern. Sichern Sie vorher!"
+msgstr ""
+"Achtung: Diese Seite wird neu geladen wenn sie die Auswahl ändern. Sichern "
+"Sie vorher!"
 
 #: admin/__init__.py:63
 msgid "General"
@@ -282,8 +277,11 @@ msgstr "%(plugin_name)s-Plugin wurde in %(placeholder)s eingefühgt"
 
 #: admin/views.py:117
 #, python-format
-msgid "%(plugin_name)s plugin edited at position %(position)s in %(placeholder)s"
-msgstr "%(plugin_name)s-Plugin auf der %(position)s position in %(placeholder)s wurde editiert."
+msgid ""
+"%(plugin_name)s plugin edited at position %(position)s in %(placeholder)s"
+msgstr ""
+"%(plugin_name)s-Plugin auf der %(position)s position in %(placeholder)s "
+"wurde editiert."
 
 #: admin/views.py:149
 msgid "Plugins where moved"
@@ -291,8 +289,37 @@ msgstr "Plugins wurden verschoben"
 
 #: admin/views.py:168
 #, python-format
-msgid "%(plugin_name)s plugin at position %(position)s in %(placeholder)s was deleted."
-msgstr "Das %(plugin_name)s-Plugin auf der  %(position)s Position in %(placeholder)s wurde gekllöscht."
+msgid ""
+"%(plugin_name)s plugin at position %(position)s in %(placeholder)s was "
+"deleted."
+msgstr ""
+"Das %(plugin_name)s-Plugin auf der  %(position)s Position in %(placeholder)s "
+"wurde gekllöscht."
+
+#: plugins/flash/cms_plugins.py:11
+msgid "Flash"
+msgstr ""
+
+#: plugins/flash/models.py:13
+#, fuzzy
+msgid "file"
+msgstr "Titel"
+
+#: plugins/flash/models.py:13
+msgid "use swf file"
+msgstr ""
+
+#: plugins/flash/models.py:14
+msgid "width"
+msgstr ""
+
+#: plugins/flash/models.py:15
+msgid "height"
+msgstr ""
+
+#: plugins/flash/templates/flash/plugin.html:3
+msgid "Missing flash plugin."
+msgstr ""
 
 #: plugins/picture/cms_plugins.py:13
 msgid "Picture"
@@ -302,7 +329,7 @@ msgstr "Bild"
 msgid "image"
 msgstr "Bild"
 
-#: plugins/text/cms_plugins.py:11
+#: plugins/text/cms_plugins.py:13
 msgid "Text"
 msgstr "Text"
 
@@ -381,8 +408,7 @@ msgstr "veröffentlicht"
 msgid "softroot"
 msgstr "Softroot"
 
-#: templates/admin/cms/page/menu.html:4
-#: templates/admin/cms/page/menu.html:5
+#: templates/admin/cms/page/menu.html:4 templates/admin/cms/page/menu.html:5
 msgid "edit this page"
 msgstr "Diese Seite editieren"
 
@@ -461,30 +487,34 @@ msgstr "Kein Plugin ausgewählt. Wählen Sie eins auf der linken Seite aus."
 
 #: templates/admin/cms/page/widgets/plugin_editor.html:18
 msgid "No Plugins present. Add a plugin to this placeholder-slot."
-msgstr "Keine Plugins vorhanden. Fügen Sie ein Plugin in diesen Platzhalter ein."
+msgstr ""
+"Keine Plugins vorhanden. Fügen Sie ein Plugin in diesen Platzhalter ein."
 
 #: templates/cms/traduction_helper.html:4
 msgid "Wanted language has not been translated yet."
 msgstr "Die gesuchte Sprache wurde noch nicht übersetzt."
 
-#: templatetags/pages_tags.py:259
+#: templatetags/pages_tags.py:263
 #, python-format
 msgid "Reverse ID not found on %(domain)s"
 msgstr "Eien reverse-ID wurde auf %(domain)s nicht gefunden"
 
-#: templatetags/pages_tags.py:260
+#: templatetags/pages_tags.py:264
 #, python-format
 msgid ""
-"A page_url template tag didn't found a page with the reverse_id %(reverse_id)s\n"
+"A page_url template tag didn't found a page with the reverse_id %(reverse_id)"
+"s\n"
 "The url of the page was: http://%(host)s%(path)s"
 msgstr ""
-"Ein page_url template tag hat keine Seite mit der revere-id  %(reverse_id)s gefunden.\n"
+"Ein page_url template tag hat keine Seite mit der revere-id  %(reverse_id)s "
+"gefunden.\n"
 "Die url der seite war: http://%(host)s%(path)s"
 
 #~ msgid "Top"
 #~ msgstr "Oben"
+
 #~ msgid "Select"
 #~ msgstr "Suswählen"
+
 #~ msgid "to change"
 #~ msgstr "zum ändern"
-

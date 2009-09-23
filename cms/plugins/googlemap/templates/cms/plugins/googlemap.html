@@ -7,6 +7,7 @@
 <script type="text/javascript" src="http://maps.google.com/maps?file=api&amp;v=2&amp;key={{ GOOGLE_MAPS_API_KEY }}&amp;hl={{ lang }}"></script>
 <script type="text/javascript">
 	//<![CDATA[
+	function(){
 		var geocoder;
 		var map;
 		
@@ -20,34 +21,40 @@
 		  map = new GMap2(document.getElementById("google-map"));
 		  map.addControl(new GSmallZoomControl());
 		  map.addControl(new GMapTypeControl());
-		
+		 
+		  {% if object.get_lat_lng %}
+		  var latLng=new GLatLng({{ object.get_lat_lng|join:", " }});
+		  addToMap(latLng);
+		  {% else %}
 		  // Create new geocoding object
 		  geocoder = new GClientGeocoder();
-		
 		  // Retrieve location information, pass it to addToMap()
-		  geocoder.getLocations(address, addToMap);
+		  geocoder.getLocations(address, onResponse);
+		  {% endif %}
 		}
 		
 		// This function adds the point to the map
 		
-		function addToMap(response)
-		{
+		function onResponse(response){
 		  // Retrieve the object
 		  place = response.Placemark[0];
 		
 		  // Retrieve the latitude and longitude
-		  point1 = new GLatLng(place.Point.coordinates[1],
-		                      place.Point.coordinates[0]);
-		  
+		  latLng = new GLatLng(place.Point.coordinates[1],
+		                       place.Point.coordinates[0]);
+		  addToMap(latLng);	
+		}
+		
+		function addToMap(latLng)
+		{
 		  // Retrieve the latitude and longitude
-		  point2 = new GLatLng(place.Point.coordinates[1] + 0.01,
-		                      place.Point.coordinates[0]);
+		  center = new GLatLng(latLng.lat() + 0.01, latLng.lng());
 		
 		  // Center the map on this point
-		  map.setCenter(point2, zoom);
+		  map.setCenter(center, zoom);
 		
 		  // Create a marker
-		  marker = new GMarker(point1);
+		  marker = new GMarker(latLng);
 		
 		  // Add the marker to map
 		  map.addOverlay(marker);
@@ -57,5 +64,6 @@
 		}
 		
 		load();
+	})();
 	//]]>
 </script>

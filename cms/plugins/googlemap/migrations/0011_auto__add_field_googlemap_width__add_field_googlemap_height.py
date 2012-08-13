@@ -10,12 +10,12 @@ class Migration(SchemaMigration):
     def forwards(self, orm):
         # Adding field 'GoogleMap.width'
         db.add_column('cmsplugin_googlemap', 'width',
-                      self.gf('django.db.models.fields.PositiveSmallIntegerField')(default=0),
+                      self.gf('django.db.models.fields.PositiveSmallIntegerField')(default=None),
                       keep_default=False)
 
         # Adding field 'GoogleMap.height'
         db.add_column('cmsplugin_googlemap', 'height',
-                      self.gf('django.db.models.fields.PositiveSmallIntegerField')(default=0),
+                      self.gf('django.db.models.fields.PositiveSmallIntegerField')(default=None),
                       keep_default=False)
 
 

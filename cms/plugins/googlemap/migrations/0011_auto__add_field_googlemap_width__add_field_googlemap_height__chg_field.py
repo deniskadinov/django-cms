@@ -8,6 +8,9 @@ from django.db import models
 class Migration(SchemaMigration):
 
     def forwards(self, orm):
+        depends_on = (
+            ("googlemap", "0010_remove_zoom_null_values"),
+        )
         # Adding field 'GoogleMap.width'
         db.add_column('cmsplugin_googlemap', 'width',
                       self.gf('django.db.models.fields.CharField')(default='100%', max_length=6),
@@ -18,9 +21,8 @@ class Migration(SchemaMigration):
                       self.gf('django.db.models.fields.CharField')(default='400px', max_length=6),
                       keep_default=False)
 
-
         # Changing field 'GoogleMap.zoom'
-        db.alter_column('cmsplugin_googlemap', 'zoom', self.gf('django.db.models.fields.PositiveSmallIntegerField')())
+        db.alter_column('cmsplugin_googlemap', 'zoom', self.gf('django.db.models.fields.PositiveSmallIntegerField')(default=13))
 
     def backwards(self, orm):
         # Deleting field 'GoogleMap.width'

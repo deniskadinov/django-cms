@@ -17,11 +17,6 @@ class Migration(SchemaMigration):
         # Deleting field 'PagePermission.can_moderate'
         db.delete_column('cms_pagepermission', 'can_moderate')
 
-        ct, created = orm['contenttypes.ContentType'].objects.get_or_create(
-            model='page', app_label='cms')
-        perm, created = orm['auth.permission'].objects.get_or_create(
-            content_type=ct, codename='publish_page', defaults=dict(name=u'Can publish Page'))
-
     def backwards(self, orm):
         # Adding model 'PageModerator'
         db.create_table('cms_pagemoderator', (
